@@ -1,0 +1,15 @@
+{
+  "name": "dola-cors-proxy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Generic CORS-forwarding proxy for DOLA Hover's Omni engine — forwards a request to whatever URL the caller names in X-Target-Url, and adds CORS headers to the response so the browser will accept it. Built for providers (e.g. NVIDIA NIM) that send no Access-Control-Allow-Origin header at all.",
+  "main": "server.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js"
+  },
+  "license": "MIT"
+}
